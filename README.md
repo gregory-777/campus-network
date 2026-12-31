@@ -43,7 +43,7 @@ This network uses five VLANs, DHCP, four ACLs, and SSH locked to IT to culminate
 
 
 ## Troubleshooting
-**The router gives no warning when an ACL name doesn't match**
+### The router gives no warning when an ACL name doesn't match
 
 When creating the ACL for the Student VLAN, the router gave me no warning for using the wrong name. The correct command to type was the former but instead I typed the latter. The router had accepted the STUDENT_in version even though I had only configured the STUDENT_IN version. It took about fifteen minutes to find and resolve the problem until I looked back at the logs, noticing a mismatch between the access list I had created and the one that was assigned to the interface.
 ```
@@ -57,7 +57,7 @@ interface g0/0/0.10
 
 
 \
-**DHCP Failing on Staff and Guest VLANs**
+### DHCP Failing on Staff and Guest VLANs
 
 After implementing DHCP into the network, I expected every address in the network to receive an IP address specific to the VLAN they belonged to (devices in the Student VLAN would receive a 192.168.10.x address, devices in Staff VLAN would receive 192.168.20.x address, and so on), however only devices in the Student VLAN received their correct address; all other addresses received a 169.254.x.x address. Since devices in the Student VLAN received addresses, I knew the trunk port between the router (acting as DHCP server) and switch was working, so it had to be a problem with every VLAN except Student. This hypothesis was correct. The Student VLAN was the only VLAN configured with an IP address, I had glossed over the step when configuring the other VLANs and it presented itself when it came down to assigning IP addresses through DHCP.
 
