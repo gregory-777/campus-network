@@ -65,12 +65,12 @@ Screenshots of every test are in [tests folder.](tests)
 | 4 | Student1 | Ping Internet | Allow |
 | 5 | Student1 | SSH to router | Deny |
 | 6 | Staff1 | Records over HTTPS | Allow |
-| 7 | Staff1 | Ping IT1 | Deny |
+| 7 | Staff1 | Ping IT | Deny |
 | 8 | Guest1 | Ping Internet | Allow |
 | 9 | Guest1 | Portal over HTTPS | Deny |
 | 10 | IT | Ping Student1 | Allow |
 | 11 | IT | SSH to router | Allow |
-| 12 | Portal | Ping IT1 | Deny |
+| 12 | Portal | Ping IT | Deny |
 
 All 12 tests worked as expected.
 
