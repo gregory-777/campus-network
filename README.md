@@ -85,7 +85,7 @@ After implementing DHCP into the network, I expected every address in the networ
 + Not much room currently for expansion
 
 ## Files
-[Campus Network File](campus network.pkt)
+[Campus Network File](campus-network.pkt)
 
 [Router Configuration](router-config.txt)
 
