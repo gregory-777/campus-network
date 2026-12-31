@@ -54,9 +54,9 @@ The SSH ACL only allows SSH to be performed by devices with a 192.168.99.x addre
 ## Testing
 Screenshots of every test are in [tests](tests) folder.
 
-![Student1 blocked from Records server](tests/test2.png)
-
-![Staff1 reaching Records server](tests/test6.png)
+| Student1: Records blocked | Staff1: Records allowed |
+|---|---|
+| ![Student1 blocked from Records server](tests/test2.png) | ![Staff1 reaching Records server](tests/test6.png) |
 
 ## Troubleshooting
 ### The router gives no warning when an ACL name doesn't match
@@ -85,3 +85,8 @@ After implementing DHCP into the network, I expected every address in the networ
 + Not much room currently for expansion
 
 ## Files
+[Campus Network File](campus network.pkt)
+
+[Router Configuration](router-config.txt)
+
+[Switch Configuration](switch-config.txt)
