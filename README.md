@@ -68,8 +68,8 @@ Screenshots of every test are in [tests folder.](tests)
 | 7 | Staff1 | Ping IT1 | Deny |
 | 8 | Guest1 | Ping Internet | Allow |
 | 9 | Guest1 | Portal over HTTPS | Deny |
-| 10 | IT1 | Ping Student1 | Allow |
-| 11 | IT1 | SSH to router | Allow |
+| 10 | IT | Ping Student1 | Allow |
+| 11 | IT | SSH to router | Allow |
 | 12 | Portal | Ping IT1 | Deny |
 
 All 12 tests worked as expected.
