@@ -52,7 +52,11 @@ Rule order matters in an ACL because access lists are read top to bottom so the 
 
 The SSH ACL only allows SSH to be performed by devices with a 192.168.99.x address (devices in IT vlan).
 ## Testing
+Screenshots of every test are in [screenshots](tests) folder.
 
+![Student1 blocked from Records server](screenshots/test2.png)
+
+![Staff1 reaching Records server](screenshots/test6.png)
 
 ## Troubleshooting
 ### The router gives no warning when an ACL name doesn't match
